@@ -1,0 +1,29 @@
+{
+  "versionCode": 1604,
+  "versionName": "palier-test-1604",
+  "apkUrl": "https://github.com/Taz1313/nida-home-ota-test/releases/download/palier-1604-test/nida-home-release.apk",
+  "sha256": "a5f911c8ff454db1f5546b079239549d658ba486555ae45505226247cc4a07cf",
+  "rescueApkUrl": "https://github.com/Taz1313/nida-home-ota-test/releases/download/palier-1604-test/nida-home-rescue.apk",
+  "rescueSha256": "1287f697ebf72f2e2566d4d511b9fb7ad7d054ea831a8dd359b71beab10f50e3",
+  "rescueVersionCode": 1604,
+  "notes": {},
+  "latestNotes": {},
+  "latestNotesVersionCode": 0,
+  "latestNotesVersionName": "",
+  "pages": [],
+  "latestPages": [],
+  "manifestSequence": 1604,
+  "keyId": "afcfe96d38f7f2c872f85fa249f4d5d3c1f8147dd606fad6b9eb0cc7a9433bcc",
+  "manifestSignature": {
+    "version": 1,
+    "keyId": "afcfe96d38f7f2c872f85fa249f4d5d3c1f8147dd606fad6b9eb0cc7a9433bcc",
+    "payload": "eyJ2ZXJzaW9uQ29kZSI6MTYwNCwidmVyc2lvbk5hbWUiOiJwYWxpZXItdGVzdC0xNjA0IiwiYXBrVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1RhejEzMTMvbmlkYS1ob21lLW90YS10ZXN0L3JlbGVhc2VzL2Rvd25sb2FkL3BhbGllci0xNjA0LXRlc3QvbmlkYS1ob21lLXJlbGVhc2UuYXBrIiwic2hhMjU2IjoiYTVmOTExYzhmZjQ1NGRiMWY1NTQ2YjA3OTIzOTU0OWQ2NThiYTQ4NjU1NWFlNDU1MDUyMjYyNDdjYzRhMDdjZiIsInJlc2N1ZUFwa1VybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9UYXoxMzEzL25pZGEtaG9tZS1vdGEtdGVzdC9yZWxlYXNlcy9kb3dubG9hZC9wYWxpZXItMTYwNC10ZXN0L25pZGEtaG9tZS1yZXNjdWUuYXBrIiwicmVzY3VlU2hhMjU2IjoiMTI4N2Y2OTdlYmY3MmYyZTI1NjZkNGQ1MTFiOWZiN2FkN2QwNTRlYTgzMWE4ZGQzNTliNzFiZWFiMTBmNTBlMyIsInJlc2N1ZVZlcnNpb25Db2RlIjoxNjA0LCJub3RlcyI6e30sImxhdGVzdE5vdGVzIjp7fSwibGF0ZXN0Tm90ZXNWZXJzaW9uQ29kZSI6MCwibGF0ZXN0Tm90ZXNWZXJzaW9uTmFtZSI6IiIsInBhZ2VzIjpbXSwibGF0ZXN0UGFnZXMiOltdLCJtYW5pZmVzdFNlcXVlbmNlIjoxNjA0LCJrZXlJZCI6ImFmY2ZlOTZkMzhmN2YyYzg3MmY4NWZhMjQ5ZjRkNWQzYzFmODE0N2RkNjA2ZmFkNmI5ZWIwY2M3YTk0MzNiY2MifQ",
+    "signature": "MEQCIH_-fUT7kWlCxSXCiQqIPnyI1nygRVaL7muLZATTtoeuAiByCajCo_WtIEzQ05tjnuUX_9-P2u-DpjNvoewdWKvXJA",
+    "keyCertificate": {
+      "rootKeyId": "5d70987ed5024bb408fd072b1729f1785ddbf04890411e7b30d981eacde2f906",
+      "keyId": "afcfe96d38f7f2c872f85fa249f4d5d3c1f8147dd606fad6b9eb0cc7a9433bcc",
+      "publicKeySpkiBase64Url": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEwK3tuGZbZ_m6UT5-KKpl-zZIG6O-7Bc769dYSCN8Ng9FLRizUrQsFeN1TlxaXld3obPmh5a5AMMB-YGCfJHLvA",
+      "signature": "MEUCIBtpn5K7IvYJtQ05fYQHCw3tHHKnRinBI8LxvAr_v7V2AiEAz19KDHadi2JwvcxSEynKSSfpVbOqLH7VRIDVU3nSzJI"
+    }
+  }
+}
